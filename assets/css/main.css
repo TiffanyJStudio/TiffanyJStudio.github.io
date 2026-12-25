@@ -4687,3 +4687,22 @@ input, select, textarea {
 		}
 
 	}
+/* Centered menu tabs */
+
+	#nav {
+		padding: 0;
+	}
+
+		#nav ul.links {
+			-moz-justify-content: center;
+			-webkit-justify-content: center;
+			-ms-justify-content: center;
+			justify-content: center;
+		}
+
+		#nav ul.icons {
+			position: absolute;
+			top: 0;
+			right: 2rem;
+			height: 100%;
+		}
